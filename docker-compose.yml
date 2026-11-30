@@ -1,0 +1,6 @@
+services:
+  trainsaathi:
+    build: .
+    container_name: trainsaathi
+    ports:
+      - "8080:80"
